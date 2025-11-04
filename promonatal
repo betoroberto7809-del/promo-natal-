@@ -1,0 +1,18 @@
+# entra na pasta do projeto
+cd "C:\meus-projetos\promo-natal"
+
+# inicializa repositório local
+git init
+
+# adiciona todos os arquivos
+git add .
+
+# faz o primeiro commit
+git commit -m "Versão inicial - Promoção de Natal 2025"
+
+# conecta ao GitHub (substitua pelo SEU usuário)
+git remote add origin https://github.com/SEU-USUARIO/promo-natal.git
+
+# envia os arquivos para o GitHub
+git branch -M main
+git push -u origin main
